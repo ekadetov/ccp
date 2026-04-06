@@ -1,0 +1,11 @@
+{
+  "name": "ccp",
+  "description": "Claude Code Plugins — curated skills for Claude Code. Currently includes Excalidraw diagram generation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ekadetov"
+  },
+  "repository": "https://gitlab.com/ekadetov/ccp",
+  "license": "MIT",
+  "keywords": ["excalidraw", "diagrams", "visualization"]
+}

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "diff -q \"${CLAUDE_PLUGIN_ROOT}/skills/excalidraw/references/pyproject.toml\" \"${CLAUDE_PLUGIN_DATA}/pyproject.toml\" >/dev/null 2>&1 || (cd \"${CLAUDE_PLUGIN_DATA}\" && cp \"${CLAUDE_PLUGIN_ROOT}/skills/excalidraw/references/pyproject.toml\" . && uv sync && uv run playwright install chromium) || rm -f \"${CLAUDE_PLUGIN_DATA}/pyproject.toml\""
+          }
+        ]
+      }
+    ]
+  }
+}
