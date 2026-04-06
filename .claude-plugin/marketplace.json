@@ -1,0 +1,17 @@
+{
+  "name": "ccp",
+  "owner": {
+    "name": "ekadetov"
+  },
+  "metadata": {
+    "description": "Curated Claude Code plugins and skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ccp",
+      "description": "Claude Code plugin with curated skills. Currently ships the Excalidraw diagram generator.",
+      "source": "./"
+    }
+  ]
+}
